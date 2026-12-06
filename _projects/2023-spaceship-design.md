@@ -1,6 +1,6 @@
 ---
 layout: project
-title: TEST EDIT Spaceship Design
+title: Spaceship Design
 description: Just a spaceship that I designed
 technologies:
   - SolidWorks
