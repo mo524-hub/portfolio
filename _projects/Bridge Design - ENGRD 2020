@@ -1,0 +1,10 @@
+---
+layout: project
+title: Bridge Design
+description: Truss Design Project for ENGRD 2020
+featured: true   # change to true to always show this project on your home page
+image: /assets/images/spaceship-design.jpg
+imagealt: Drawing of the bridge
+---
+
+Some information will go here
