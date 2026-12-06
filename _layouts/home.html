@@ -33,7 +33,7 @@ layout: default
     {% assign newest = site.projects | reverse %}
     {% assign featured = newest | where_exp: "p", "p.featured == true" %}
     {% assign rest = newest | where_exp: "p", "p.featured != true" %}
-    {% assign selected = featured | concat: rest | slice: 0, 3 %}
+    {% assign selected = featured | concat: rest | slice: 0, 1 %}
     {% for project in selected %}
       {% include project-card.html project=project heading="h3" %}
     {% endfor %}
