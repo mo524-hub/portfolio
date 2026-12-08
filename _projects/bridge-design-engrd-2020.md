@@ -25,7 +25,7 @@ The given parameters are as follows:
 - Structural configuration is a planar, pin-jointed truss
 
 
-# **Initial Proposal** 
+# **Design Proposal** 
 Following some research, an initial truss design was proposed and a lightweight material chosen. The necessary information was gathered and a plan constructed to determine the minimum area necessary to meet the design requirements. Minimizing area was a priority as this minimizes weight which contributes to minimizing the amount of material used in construction, as instructed. 
 
 ![Design choices and analysis plan]({{ "/assets/images/initial_proposal.png" | relative_url }})
@@ -34,7 +34,7 @@ The initial bridge design is composed of two simple, identical trusses, one on e
 
 Most calculations were completed under the assumption that the load is evenly split between the two identical trusses. Therefore, the 30kN load was reduced to a 15kN load for the following calculations. 
 
-# **Full FBD** 
+## **Full FBD** 
 This diagram shows the full free-body diagram of the truss under a 15kN load. A design choice was made to consider the entire 3.0m height for the truss. A decision was made to use 11 truss members as a balance between stability and weight. Additional truss members can make a bridge more stable, but it also adds weight, and the goal is to minimize material used. 
 
 ![Full free-body diagram of one truss]({{ "/assets/images/full_fbd.png" | relative_url }})
@@ -121,7 +121,7 @@ The final step was to verify that the proposed dimensions fit the given conditio
 
 Additionally, the total mass of the structure was computed. A value of 17.3kg was obtained, which is quite light and fairly reasonable for a small bridge.
 
-# **Comparison of Design Iterations**
+## **Comparison of Design Iterations**
 In the proposed bridge design, a cross-section with a hollow tube geometry was presented. However, another design consisted of a solid tube instead, with the same cross-sectional area. This design was ultimately discarded as the hollow tube structure was superior under both bending and buckling conditions, while carrying the same weight. 
 
 Since the cross-sectional area was the same, both the solid rod and hollow tube provide identical values for axial stress, deflection, mass, and factor of safety. The difference in geometry becomes apparent when computing I, the second moment of area. This value is used in computations for bending and buckling. In both cases, a larger I provides better stability. A hollow tube can support more compression before buckling. This geometry also makes the beam more resistant to bending. 
@@ -130,10 +130,10 @@ Since the cross-sectional area was the same, both the solid rod and hollow tube 
 Material Chosen: Titanium 6Al-4V
 - Titanium was chosen because it is very light while still being strong, so it provides a high factor of safety against yield, as the area ended up being determined by deflection. In reality, titanium is resistant to corrosion and weather, which is good for an outdoor bridge in Ithaca. 
 
-Cross-Section Geometry: Hollow Tube
-Inner Radius = 2.5mm
-Outer Radius = 4.5mm
-Bridge Height = 3.0m
-Truss Design
-![Final truss design]({{ "/assets/images/final_truss_design.png" | relative_url }}){: .inline-image-r style="width: 300px"}
+- **Cross-Section Geometry:** Hollow Tube
+- **Inner Radius:** 2.5mm
+- **Outer Radius:** 4.5mm
+- **Bridge Height:** 3.0m
+**Truss Design**
+![Final truss design]({{ "/assets/images/final_truss_design.png" | relative_url }})
 
