@@ -129,6 +129,7 @@ Since the cross-sectional area was the same, both the solid rod and hollow tube 
 # **Final Summary**
 Material Chosen: Titanium 6Al-4V
 - Titanium was chosen because it is very light while still being strong, so it provides a high factor of safety against yield, as the area ended up being determined by deflection. In reality, titanium is resistant to corrosion and weather, which is good for an outdoor bridge in Ithaca. 
+
 Cross-Section Geometry: Hollow Tube
 Inner Radius = 2.5mm
 Outer Radius = 4.5mm
