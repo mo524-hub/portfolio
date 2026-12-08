@@ -134,6 +134,6 @@ Material Chosen: Titanium 6Al-4V
 - **Inner Radius:** 2.5mm
 - **Outer Radius:** 4.5mm
 - **Bridge Height:** 3.0m
-**Truss Design**
+- **Truss Design**
 ![Final truss design]({{ "/assets/images/final_truss_design.png" | relative_url }})
 
